@@ -1,0 +1,60 @@
+<!-- index.html — site do comprador (descrição, histórico 1867, vitrine AJAX) -->
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="utf-8" />
+    <title>Poções e Soluções – Loja</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- CSS base do site -->
+    <link href="./styles.css" rel="stylesheet" />
+  </head>
+  <body class="dark">
+    <header class="container">
+      <h1>Poções e Soluções</h1>
+      <p class="subtitle">“Magia engarrafada desde 1867.”</p>
+      <nav>
+        <a href="./index.html" aria-current="page">Loja</a>
+        <a href="./admin.html">Admin</a>
+      </nav>
+    </header>
+
+    <main class="container">
+      <!-- Descrição da loja -->
+      <section class="card">
+        <h2>Sobre a Loja</h2>
+        <p>
+          No coração do Beco Vertical, Annabelle Merigold prepara poções
+          artesanais com ingredientes raros e efeitos surpreendentes.
+        </p>
+      </section>
+
+      <!-- Histórico com o ano pedido -->
+      <section class="card">
+        <h2>Histórico</h2>
+        <p>
+          Fundada em <strong>1867</strong>, a Poções e Soluções cresceu como
+          referência de qualidade no mundo bruxo. A tradição continua viva.
+        </p>
+        <div class="gallery">
+          <img src="https://i.ibb.co/ZzS7xb2/rsz-sky.png" alt="Blue Sky" />
+          <img src="https://i.ibb.co/pyhZJXf/rsz-lilas.png" alt="Perfume" />
+          <img src="https://i.ibb.co/DkzdL1q/rsz-pinus.png" alt="Pinus" />
+        </div>
+      </section>
+
+      <!-- Vitrine puxa dados da API via shop.js -->
+      <section class="card">
+        <h2>Produtos</h2>
+        <div id="products" class="grid"></div>
+      </section>
+    </main>
+
+    <footer class="container footer">
+      <!-- rodapé de contato -->
+      <p>Contato: contato@pocoesesolucoes.com</p>
+      <p>Beco Vertical, 13 – Horário: 9h–18h</p>
+    </footer>
+
+    <script src="./shop.js" defer></script>
+  </body>
+</html>

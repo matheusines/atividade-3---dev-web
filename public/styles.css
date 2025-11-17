@@ -1,0 +1,236 @@
+
+:root{
+  --bg: #0f1115;        
+  --card: #151923;      
+  --muted: #9aa4b2;     
+  --fg: #e6e9ee;        
+  --accent: #7aa2f7;    
+  --danger: #ef4444;    
+  --border: #252b36;    
+
+  --radius-sm: 8px;      
+  --radius-md: 10px;     
+  --radius-lg: 12px;     
+  --container-max: 1000px; 
+  --sp-1: 8px;          
+  --sp-2: 12px;         
+  --sp-3: 16px;         
+  --sp-4: 24px;         
+}
+
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+
+
+body.dark{
+  background: var(--bg);
+  color: var(--fg);
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  line-height: 1.4; 
+}
+
+.container{
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: var(--sp-4);
+}
+
+header{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-3);
+}
+
+h1{
+  margin: 0;
+  font-size: 28px;
+  letter-spacing: .2px; 
+}
+
+.subtitle{
+  color: var(--muted);
+  margin: 4px 0 0 0;
+}
+
+/* Navegação principal */
+nav a{
+  color: var(--accent);
+  text-decoration: none;
+  margin-left: var(--sp-3);
+}
+nav a[aria-current="page"]{
+  text-decoration: underline; 
+}
+
+
+.card{
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: var(--sp-3);
+  margin: var(--sp-3) 0;
+}
+
+
+.gallery{
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+}
+.gallery img{
+  width: 120px;
+  height: 120px;
+  object-fit: contain;          
+  background: #0b0e14;          
+  border-radius: var(--radius-sm);
+}
+
+
+.grid{
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: var(--sp-3);
+}
+
+/* Card do produto */
+.product{
+  background: #0b0e14;                     
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;                        
+  display: flex;
+  flex-direction: column;
+}
+
+.product img{
+  width: 100%;
+  height: 160px;                           
+  object-fit: contain;
+  background: #0c0f15;                     
+}
+
+.product-body{
+  padding: var(--sp-2);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+}
+
+.desc{
+  color: var(--muted);
+  min-height: 48px;                        
+}
+
+.price-row{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.price{ font-weight: 600; }
+
+
+.buy-btn{
+  background: var(--accent);
+  border: none;
+  color: #0a0c10;
+  padding: var(--sp-2) var(--sp-3);
+  border-radius: var(--radius-sm);
+}
+.buy-btn:disabled{
+  cursor: not-allowed;
+  opacity: .85;
+}
+
+
+.footer{
+  color: var(--muted);
+  text-align: center;
+}
+
+
+.grid-admin{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--sp-3);
+}
+
+@media (max-width: 820px){
+  .grid-admin{ grid-template-columns: 1fr; }
+}
+
+
+.form{
+  display: flex;
+  flex-direction: column;
+  gap: 10px; 
+}
+
+.form input,
+.form textarea{
+  width: 100%;
+  background: #0b0e14;
+  color: var(--fg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: var(--sp-2);
+}
+
+.form textarea{ min-height: 90px; } 
+
+.form button{
+  background: var(--accent);
+  border: none;
+  color: #0b0e14;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+}
+
+.msg{
+  margin-top: var(--sp-1);
+  color: var(--muted);
+}
+
+
+.list{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.row{
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  background: #0b0e14;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 10px;
+}
+
+.row img{
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+  background: #0c0f15;
+  border-radius: var(--radius-sm);
+}
+
+.row-info{
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1; 
+}
+
+button.danger{
+  background: transparent;
+  border: 1px solid var(--danger);
+  color: var(--danger);
+  padding: 6px 10px;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+}
